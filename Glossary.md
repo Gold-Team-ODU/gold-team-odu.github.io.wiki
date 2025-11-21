@@ -1,4 +1,4 @@
-Authors: Brennen Gabriel, Gabriel Lugo-Maldonado
+**Authors:** Brennen Gabriel, Gabriel Lugo-Maldonado
 
 Adaptive Learning – An educational method that adjusts content difficulty based on the learner’s performance to personalize the learning experience.
 
