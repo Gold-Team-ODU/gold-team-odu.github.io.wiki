@@ -1,6 +1,4 @@
-Authors: Brennen Gabriel, Gabriel Lugo-Maldonado
-
-# References
+**Authors:** Brennen Gabriel, Gabriel Lugo-Maldonado
 
 1) “About Us - DragonBox / WeWantToKnow.” Dragonbox.com, [dragonbox.com/about](http://dragonbox.com/about).
 
