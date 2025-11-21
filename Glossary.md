@@ -1,4 +1,4 @@
-# Definitions
+# Glossary
 
 Adaptive Learning – An educational method that adjusts content difficulty based on the learner’s performance to personalize the learning experience.
 
