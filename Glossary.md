@@ -1,7 +1,5 @@
 Authors: Brennen Gabriel, Gabriel Lugo-Maldonado
 
-# Glossary
-
 Adaptive Learning – An educational method that adjusts content difficulty based on the learner’s performance to personalize the learning experience.
 
 Algebraic Concepts – Foundational mathematical principles involving variables, equations, expressions, and functions typically taught in middle and high school.
