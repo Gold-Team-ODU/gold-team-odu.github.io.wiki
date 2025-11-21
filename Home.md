@@ -1,4 +1,4 @@
-**Authors:** 
+**Authors:** Gabriel Lugo, Brennen Gabriel
 
 # [Rogue-like Algebra](https://gold-team-odu.github.io/)
 
