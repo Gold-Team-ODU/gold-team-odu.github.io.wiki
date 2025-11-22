@@ -1,9 +1,18 @@
 **Authors:** Bryan K. Baker Jr.
 
-# Enemies
+# Characters
+## Player
+The player is controlled by the user of the game. They are able to be controlled in the overworld top-down section of gameplay. It is the player's goal to beat the various dungeons that the game presents alongside the challenges that lie therein. They have 2 equipment slots, being reserved for items such as a sword and a shield, which will help the player in any enemy encounters they may find themselves in.
+
+## Enemies
 In *Rogue-Like Algebra*, enemy encounters are part of the flow of the game as they are the primary way of testing a player's skills in both specific quirks of the game as well as an understanding of algebraic concepts learned at the point of the game they are in.
 
 Enemies are present throughout the world as characters that the player will encounter. They are initially non-aggressive idling characters until they notice a player within an enemy-specific aggression (aggro) radius, after which they will pursue the player until either an encounter is initiated by the physical collision of an enemy with the player or the player has exited the enemy's pursing radius (also enemy-specific)
+
+## Passive Characters (NPCs)
+*In the context of *Rogue-Like Algebra*, "NPC" will refer to any non-playable passive character.*
+
+NPCs are passive characters that the player may encounter in the world of the game that are used to either help the player directly such as providing items through a shop and giving notice on various mechanics or to flesh out the world of *Rogue-Like Algebra*.
 
 # Enemy Encounter
 If an enemy has physically collided with a player, the game will transition into a battle scene with the encountered enemy as the opponent.
