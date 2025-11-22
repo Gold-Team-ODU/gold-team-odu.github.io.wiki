@@ -1,4 +1,4 @@
-The controls are quite simple and minimalistic.
+The controls are kept simple and minimalistic.
 
 # Keyboard / Mouse
 
