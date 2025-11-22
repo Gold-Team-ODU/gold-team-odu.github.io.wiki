@@ -14,7 +14,7 @@
 
 ## 2. Add to Library
 
-1. Through Steam's **STORE **page, navigate to the search bar and type in "Rogue-Like Algebra"
+1. Through Steam's **STORE** page, navigate to the search bar and type in "Rogue-Like Algebra"
 
 2. Select the blue **Add to Library** button, which will put the game in your Steam library
 
