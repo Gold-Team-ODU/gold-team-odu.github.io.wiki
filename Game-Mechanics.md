@@ -1,4 +1,6 @@
-**Authors:** Bryan K. Baker Jr., Jacob Thompson
+**Authors:** Bryan K. Baker Jr., Jacob Thompson, Gabriel Lugo-Maldonado
+
+***
 
 # Characters
 ## Player
