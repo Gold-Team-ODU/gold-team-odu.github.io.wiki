@@ -7,6 +7,6 @@ We aim to develop a game to help those who struggle to understand algebra. Our g
 
 [Glossary](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/Glossary)
 
-[How to Install](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/How-to-Install)
+[Controls](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/Controls)
 
 [References](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/References) 
