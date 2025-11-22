@@ -14,7 +14,7 @@ Enemies are present throughout the world as characters that the player will enco
 
 NPCs are passive characters that the player may encounter in the world of the game that are used to either help the player directly such as providing items through a shop and giving notice on various mechanics or to flesh out the world of *Rogue-Like Algebra*.
 
-# Enemy Encounter
+# Enemy Encounters
 If an enemy has physically collided with a player, the game will transition into a battle scene with the encountered enemy as the opponent.
 
 *Specific battle mechanics have not been finalized yet*
