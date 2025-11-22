@@ -5,10 +5,12 @@ We aim to develop a game to help those who struggle to understand algebra. Our g
 
 ## Table of Contents 
 
-[Glossary](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/Glossary)
-
 [Controls](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/Controls)
 
 [Game Mechanics](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/Game-Mechanics)
+
+[Glossary](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/Glossary)
+
+[How to Install](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/How-to-Install)
 
 [References](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/References) 
