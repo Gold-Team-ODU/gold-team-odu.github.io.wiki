@@ -1,5 +1,7 @@
 **Authors:** Brennen Gabriel, Gabriel Lugo-Maldonado
 
+***
+
 1) “About Us - DragonBox / WeWantToKnow.” Dragonbox.com, [dragonbox.com/about](http://dragonbox.com/about).
 
 2) Prodigy. “Prodigy Math | Prodigy Education.” Www.prodigygame.com, [www.prodigygame.com/main-en/prodigy-math/]      
