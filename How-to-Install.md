@@ -10,4 +10,4 @@
 
 ## 3. Download
 
-\<insert text about how to get Steam\>
+\<insert text about how to download after adding to library\>
