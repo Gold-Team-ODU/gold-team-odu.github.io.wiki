@@ -1,5 +1,7 @@
 **Authors:** Gabriel Lugo-Maldonado, Jillian Cequeria
 
+***
+
 # Native
 
 ## 1. Install Steam
