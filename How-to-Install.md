@@ -1,5 +1,7 @@
 **Authors:** Gabriel Lugo-Maldonado
 
+# Native
+
 ## 1. Install Steam
 
 \<insert text about how to get Steam\>
@@ -11,3 +13,7 @@
 ## 3. Download
 
 \<insert text about how to download after adding to library\>
+
+# Web-based
+
+Coming soon!
