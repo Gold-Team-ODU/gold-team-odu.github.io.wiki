@@ -9,4 +9,6 @@ We aim to develop a game to help those who struggle to understand algebra. Our g
 
 [Controls](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/Controls)
 
+[Game Mechanics](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/Game-Mechanics)
+
 [References](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/References) 
