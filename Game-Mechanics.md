@@ -1,4 +1,4 @@
-**Authors:** Bryan K. Baker Jr.
+**Authors:** Bryan K. Baker Jr., Jacob Thompson
 
 # Characters
 ## Player
@@ -22,3 +22,12 @@ If an enemy has physically collided with a player, the game will transition into
 If the player defeats the enemy in the encounter, they will receive a reward that's proportional to the enemy's importance in both difficulty and context of the game (e.g. harder enemies rewarding more things, enemies with importance to story rewarding specific items)
 
 Should the player lose the encounter, they will be ejected from the battle back into the over world with one less health.
+
+# Dungeon Exploration
+Each new game provides an entirely new experience, with no two games being the same! You as the player will navigate new dungeons that adapt based on your performance.
+
+## Procedural Dungeons
+Every dungeon is made of interconnected rooms. There is always at least one path from the dungeon’s entrance to its exit. Your challenge is to find it while overcoming the obstacles within. The dungeon’s shape, room sizes, and what you find in each room are all determined by a special “seed” which is either randomly chosen or one you can set yourself. Using the same seed will recreate the exact dungeon layout, which is handy if you want to replay a favorite adventure or challenge a friend to do better!
+
+## Adaptive Difficulty
+As the math problems you solve get harder, the dungeons themselves become more treacherous and visually intense. Darker themes, more ominous music, and tougher obstacles will let you know the stakes are rising. The game will sometimes let you pick between two different paths. This could mean choosing between two types of algebra problems, going for a harder route with bigger rewards, or taking a safer detour to heal up.
