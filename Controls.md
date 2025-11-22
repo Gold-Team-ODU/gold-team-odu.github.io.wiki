@@ -1,3 +1,7 @@
+**Authors:** Gabriel Lugo-Maldonado
+
+***
+
 The controls are kept simple and minimalistic.
 
 # Keyboard / Mouse
