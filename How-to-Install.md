@@ -20,7 +20,7 @@
 
 ## 3. Download
 
-1. Select the game from the LIBRARY tab
+1. Select the game from the **LIBRARY** tab
 
 2. Click **INSTALL**
 
