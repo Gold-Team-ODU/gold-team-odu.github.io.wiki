@@ -1,4 +1,4 @@
-**Authors:** Brennen Gabriel, Gabriel Lugo-Maldonado
+**Authors:** Brennen Gabriel, Gabriel Lugo-Maldonado, Brandon Thomas
 
 ***
 
@@ -30,3 +30,7 @@
      game-algorithm/](http://hackerearth.com/blog/developers/creating-first-2d-game-algorithm/)
 
 12) Team Gold. “Lab 1 – Rogue-like Algebra.” Team Gold, 6 Oct. 2025, https://gold-team-odu.github.io/labs
+
+13) “Godot Engine – Official Documentation.” Godot Docs, 2025, https://docs.godotengine.org/en/stable/.
+
+14) 
