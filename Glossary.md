@@ -1,4 +1,4 @@
-**Authors:** Brennen Gabriel, Gabriel Lugo-Maldonado
+**Authors:** Brennen Gabriel, Gabriel Lugo-Maldonado, Brandon Thomas
 
 ***
 
@@ -29,3 +29,5 @@ Integrated Development Environment (IDE) – A software suite that provides tool
 Turn-Based Combat – A gameplay mechanic where players and opponents take alternating turns to perform actions such as attacking or defending.
 
 **Visual Studio Code (VS Code)** – A popular, lightweight code editor developed by Microsoft, used for writing and debugging code.
+
+** - A collection of visual elements through which a user interacts with a software application, such as buttons, menus, icons, and text fields.
