@@ -33,4 +33,4 @@
 
 13) “Godot Engine – Official Documentation.” Godot Docs, 2025, https://docs.godotengine.org/en/stable/.
 
-14) 
+14) “Python 3.12 Documentation.” Python.org, Python Software Foundation, https://docs.python.org/3/.
