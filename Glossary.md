@@ -30,4 +30,4 @@ Turn-Based Combat – A gameplay mechanic where players and opponents take alter
 
 **Visual Studio Code (VS Code)** – A popular, lightweight code editor developed by Microsoft, used for writing and debugging code.
 
-** - A collection of visual elements through which a user interacts with a software application, such as buttons, menus, icons, and text fields.
+**User Interface** - A collection of visual elements through which a user interacts with a software application, such as buttons, menus, icons, and text fields.
