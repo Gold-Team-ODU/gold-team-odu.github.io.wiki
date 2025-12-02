@@ -1,5 +1,4 @@
-**Authors:** Brennen Gabriel \
-Gold Team, 2025
+**Authors:** Brennen Gabriel 
 ***
 
 
