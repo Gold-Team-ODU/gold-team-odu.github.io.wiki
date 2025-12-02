@@ -1,4 +1,4 @@
-**Authors:** Brennen Gabriel, Jillian Cequeria
+**Authors:** Brennen Gabriel, Jillian Cequeria, Gabriel Lugo-Maldonado
 ***
 
 
@@ -39,12 +39,11 @@ Your HUD keeps you informed during exploration and battles.
 
 ## Moving Through the Dungeon 
 
-**Movement uses the Character Controller requirements** \
-Controls \
-W / A / S / D — Move \
-Left Analog Stick — Controller movement \
-F key / A button — Interact \
-E — Open chests/doors \
+**Movement uses the Character Controller requirements**
+Controls
+W / A / S / D — Move
+Left Analog Stick — Controller movement
+F key / A button — Interact
 
 **Step-by-Step Movement**
 1. Press W to move up.
