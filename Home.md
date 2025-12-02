@@ -18,4 +18,6 @@ We aim to develop a game to help those who struggle to understand algebra. Our g
 
 [How to Install](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/How-to-Install)
 
+[User Manual](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/User-Manual)
+
 [References](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/References) 
