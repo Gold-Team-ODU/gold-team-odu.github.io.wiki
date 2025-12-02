@@ -36,3 +36,37 @@ Your HUD keeps you informed during exploration and battles.
 6. Equation Prompt Zone
 
 ## Moving Through the Dungeon 
+
+**Movement uses the Character Controller requirements** \
+Controls \
+W / A / S / D — Move \
+Left Analog Stick — Controller movement \
+F key / A button — Interact \
+E — Open chests/doors \
+
+**Step-by-Step Movement**
+1. Press W to move up.
+2. Approach hallways or doorways.
+3. Stop walking automatically when reaching a wall — walls cannot be traversed (Tile Map Requirement).
+
+## Interacting With the World
+
+**Interaction uses ONE universal action**
+
+How to Interact:
+1. Walk up to an object (chest, door, etc.).
+2. Press F (keyboard) or A (gamepad).
+3. Follow on-screen instructions. 
+
+## Enemy Encounter
+Enemies roam the dungeon and respond to your presence
+**Enemy States**
+* Idle – Enemy does not see you.
+* Chase – Enemy detects you and pursues.
+* Battle – Triggered on collision.
+* Defeated – After you solve enough math problems.
+
+**Encounter Steps**
+1. Walk near an enemy.
+2. When they detect you, they chase.
+3. Touching an enemy triggers a Battle State.
