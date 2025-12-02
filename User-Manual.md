@@ -8,6 +8,9 @@
 Thank you for choosing Rogue-Like Algebra, the game that turns math problems into powerful attacks, defenses, and dungeon-crawling excitement! Whether you’re a student sharpening your algebra skills or a seasoned gamer ready for a new challenge, we’re here to guide you every step of the way.
 Your journey begins now—grab your gear, trust your brain, and prepare to conquer the dungeon one equation at a time!
 
+## Table of Contents 
+
+
 ## Getting Started
 1. If you have haven't downloaded Rouge Like Algebra refer to [How to Install](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/How-to-Install)
 2. Navigate to the your steam library and click on the game icon  
@@ -79,3 +82,14 @@ When in the Battle State, you must solve a set amount of algebra problems in ord
 * Answer a question incorrectly and the enemy will attack and your health will decrease.
 * Defeating an enemy provides you with loot.
 * Defeating all enemies on a floor allows you to progress to the next floor.
+
+## Glossary
+1. Adaptive Learning – Difficulty adjusts based on performance.
+2. Procedural Generation – Algorithmic random dungeon creation.
+3. Rogue-like – Randomized dungeons, replayability, turn-based elements.
+4. Godot – The engine powering the game.
+5. Rust – Controls backend logic and question generator.
+6. Turn-Based Combat – One action per turn per character.
+7. Tile Map – Grid-based world layout.
+8. Seed Value – Determines dungeon layout randomness.
+
