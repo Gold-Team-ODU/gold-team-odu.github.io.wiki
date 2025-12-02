@@ -59,6 +59,7 @@ How to Interact:
 
 ## Enemy Encounter
 Enemies roam the dungeon and respond to your presence
+
 **Enemy States**
 * Idle – Enemy does not see you.
 * Chase – Enemy detects you and pursues.
@@ -72,6 +73,9 @@ Enemies roam the dungeon and respond to your presence
 
 ## Solving Algebra Problems
 When in the Battle State, you must solve a certain amount of algebra problems in order to defeat the enemy.
+
 **Problem Solving**
-* Get a question correct and your character will damage the enemy, decreasing it's health.
-* Answer the question incorrectly and the enemy will attack and damage your character instead.
+* Get a question correct and you will damage the enemy, decreasing it's health.
+* Answer the question incorrectly and the enemy will attack and damage you.
+* Defeating an enemy provides you with loot.
+* 
