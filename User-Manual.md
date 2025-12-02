@@ -1,4 +1,4 @@
-**Authors:** Brennen Gabriel 
+**Authors:** Brennen Gabriel, Jillian Cequeria
 ***
 
 
@@ -69,3 +69,9 @@ Enemies roam the dungeon and respond to your presence
 1. Walk near an enemy.
 2. When they detect you, they chase.
 3. Touching an enemy triggers a Battle State.
+
+## Solving Algebra Problems
+When in the Battle State, you must solve a certain amount of algebra problems in order to defeat the enemy.
+**Problem Solving**
+* Get a question correct and your character will damage the enemy, decreasing it's health.
+* Answer the question incorrectly and the enemy will attack and damage your character instead.
