@@ -10,6 +10,14 @@ Your journey begins now—grab your gear, trust your brain, and prepare to conqu
 
 ## Table of Contents 
 1. [Getting Started](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/User-Manual#table-of-contents)
+2. [Main Menu](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/User-Manual#main-menu)
+3. [HUD Overview](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/User-Manual#hud-overview)
+4. [Moving Through the Dungeon](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/User-Manual#moving-through-the-dungeon)
+5. [Interacting with the World](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/User-Manual#interacting-with-the-world)
+6. [Enemy Encounter](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/User-Manual#enemy-encounter)
+7. [Battle State](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/User-Manual#battle-state)
+8. [Game Over](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/User-Manual#game-over)
+9. [Glossary](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/User-Manual#glossary)
 
 
 
@@ -43,9 +51,9 @@ Your HUD keeps you informed during exploration and battles.
 
 **Movement uses the Character Controller requirements**
 Controls
-W / A / S / D — Move
-Left Analog Stick — Controller movement
-F key / A button — Interact
+* W / A / S / D — Move 
+* Left Analog Stick — Controller movement 
+* F key / A button — Interact
 
 **Step-by-Step Movement**
 1. Press W to move up.
@@ -85,7 +93,7 @@ When in the Battle State, you must solve a set amount of algebra problems in ord
 * Losing all of your health points will result in a game over.
 
 ## Game Over
-You will be returned to the first floor in the game, but you get to keep all of the loot you have earned thus far. 
+You will be returned to the first floor in the game
 
 ## Glossary
 1. Adaptive Learning – Difficulty adjusts based on performance.
