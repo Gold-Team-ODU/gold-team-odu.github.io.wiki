@@ -9,7 +9,7 @@ Thank you for choosing Rogue-Like Algebra, the game that turns math problems int
 Your journey begins now—grab your gear, trust your brain, and prepare to conquer the dungeon one equation at a time!
 
 ## Table of Contents 
-[Getting Started](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/User-Manual#table-of-contents)
+1. [Getting Started](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/User-Manual#table-of-contents)
 
 
 
