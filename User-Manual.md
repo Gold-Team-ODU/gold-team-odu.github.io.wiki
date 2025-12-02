@@ -82,6 +82,10 @@ When in the Battle State, you must solve a set amount of algebra problems in ord
 * Answer a question incorrectly and the enemy will attack and your health will decrease.
 * Defeating an enemy provides you with loot.
 * Defeating all enemies on a floor allows you to progress to the next floor.
+* Losing all of your health points will result in a game over.
+
+## Game Over
+You will be returned to the first floor in the game, but you get to keep all of the loot you have earned thus far. 
 
 ## Glossary
 1. Adaptive Learning – Difficulty adjusts based on performance.
