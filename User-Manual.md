@@ -71,11 +71,11 @@ Enemies roam the dungeon and respond to your presence
 2. When they detect you, they chase.
 3. Touching an enemy triggers a Battle State.
 
-## Solving Algebra Problems
+**Battle State**
 When in the Battle State, you must solve a certain amount of algebra problems in order to defeat the enemy.
 
 **Problem Solving**
-* Get a question correct and you will damage the enemy, decreasing it's health.
-* Answer the question incorrectly and the enemy will attack and damage you.
+* Answer a question correctly and you will damage the enemy, decreasing it's health.
+* Answer a question incorrectly and the enemy will attack and your health will decrease.
 * Defeating an enemy provides you with loot.
-* 
+* Defeating all enemies on a floor allows you to progress to the next floor.
