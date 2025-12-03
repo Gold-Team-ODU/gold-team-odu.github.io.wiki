@@ -1,5 +1,5 @@
 **Authors:** Brennen Gabriel, Jillian Cequeria, Gabriel Lugo-Maldonado, Bryan Baker, Brandon Thomas
-***
+*** **Last Updated:** December 2025  
 
 
 # User Manual
