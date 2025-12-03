@@ -99,13 +99,13 @@ When in the Battle State, you must solve a set amount of algebra problems in ord
 ## Game Over
 You will be returned to the first floor in the game and you must start over.
 
-## Glossary
-1. Adaptive Learning – Difficulty adjusts based on performance.
-2. Procedural Generation – Algorithmic random dungeon creation.
-3. Rogue-like – Randomized dungeons, replayability, turn-based elements.
-4. Godot – The engine powering the game.
-5. Rust – Controls backend logic and question generator.
-6. Turn-Based Combat – One action per turn per character.
-7. Tile Map – Grid-based world layout.
-8. Seed Value – Determines dungeon layout randomness.
+# Glossary
+**Adaptive Learning** – Difficulty adjusts based on player performance.  
+**Procedural Generation** – Dungeons generated algorithmically using a seed.  
+**Rogue-like** – Replayable design with randomized levels and risk-based progression.  
+**Godot** – Game engine powering the project.  
+**Rust** – Backend logic and question generation.  
+**Turn-Based Combat** – One action per turn per character.  
+**Tile Map** – Grid-based level layout.  
+**Seed Value** – Numerical input determining dungeon layout randomness.
 
