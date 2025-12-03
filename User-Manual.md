@@ -40,15 +40,15 @@ The Main Menu allows you to begin your adventure or adjust your gameplay prefere
 2. A dungeon will be generated using a random seed.
 3. Your character spawns at the dungeon entrance.
 
-## HUD Overview 
-Your HUD keeps you informed during exploration and battles.
+# HUD Overview
+Your HUD provides real-time information during exploration and battles.
 
-**HUD Elements**
-1. Player Health Bar
-3. Inventory Indicator
-4. Location/Hints Panel
-5. Enemy Detection Alerts
-6. Equation Prompt Zone
+### HUD Elements
+- **Player Health Bar** – Displays your current HP.  
+- **Inventory Indicator** – Shows available items such as potions or keys.  
+- **Location / Hints Panel** – Displays context-sensitive information.  
+- **Enemy Detection Alerts** – Warns you when enemies are nearby.  
+- **Equation Prompt Zone** – Shows algebra problems during battles.
 
 ## Moving Through the Dungeon 
 
