@@ -1,4 +1,4 @@
-**Authors:** Brennen Gabriel, Jillian Cequeria, Gabriel Lugo-Maldonado
+**Authors:** Brennen Gabriel, Jillian Cequeria, Gabriel Lugo-Maldonado, Bryan Baker
 ***
 
 
@@ -23,17 +23,17 @@ Your journey begins now—grab your gear, trust your brain, and prepare to conqu
 
 ## Getting Started
 1. If you have haven't downloaded Rouge Like Algebra refer to [How to Install](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/How-to-Install)
-2. Navigate to the your steam library and click on the game icon  
+2. Navigate to your Steam library and click on the game icon  
 3. Wait for assets to load.
 4. Press Play.
 
 ## Main Menu
-* Play – Begin a new dungeon run.
+* Play – Begin a new run.
 * Options – View Graphics, Audio, Accessibility, and Miscellaneous. 
 * Exit – Close the game. 
 
 ### Step-by-Step
-1. Click the "Play" button .
+1. Click the "Play" button.
 2. A dungeon will be generated using a random seed.
 3. Your character spawns at the dungeon entrance.
 
@@ -70,7 +70,7 @@ How to Interact:
 3. Follow on-screen instructions. 
 
 ## Enemy Encounter
-Enemies roam the dungeon and respond to your presence
+Enemies roam the dungeon and respond to your presence.
 
 **Enemy States**
 * Idle – Enemy does not see you.
