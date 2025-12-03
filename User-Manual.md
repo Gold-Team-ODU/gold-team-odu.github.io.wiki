@@ -30,6 +30,8 @@ This User Manual will guide you through everything you need to know to play the 
 4. Press Play.
 
 ## Main Menu
+The Main Menu allows you to begin your adventure or adjust your gameplay preferences.
+
 * Play – Begin a new run.
 * Options – View Graphics, Audio, Accessibility, and Miscellaneous. 
 * Exit – Close the game. 
