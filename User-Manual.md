@@ -5,8 +5,10 @@
 # User Manual
 
 ## Welcome Adventurer!
-Thank you for choosing Rogue-Like Algebra, the game that turns math problems into powerful attacks, defenses, and dungeon-crawling excitement! Whether you’re a student sharpening your algebra skills or a seasoned gamer ready for a new challenge, we’re here to guide you every step of the way.
-Your journey begins now—grab your gear, trust your brain, and prepare to conquer the dungeon one equation at a time!
+
+Thank you for choosing **Rogue-Like Algebra**, the dungeon-crawler where your greatest weapon is your brain. Solve algebra problems, defeat enemies, collect loot, and explore procedurally generated dungeons—one equation at a time. Your journey begins now—grab your gear, trust your brain, and prepare to conquer the dungeon one equation at a time!
+
+This User Manual will guide you through everything you need to know to play the game confidently and successfully.
 
 ## Table of Contents 
 1. [Getting Started](https://github.com/Gold-Team-ODU/gold-team-odu.github.io/wiki/User-Manual#table-of-contents)
