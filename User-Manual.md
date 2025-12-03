@@ -93,7 +93,7 @@ When in the Battle State, you must solve a set amount of algebra problems in ord
 * Losing all of your health points will result in a game over.
 
 ## Game Over
-You will be returned to the first floor in the game
+You will be returned to the first floor in the game and you must start over.
 
 ## Glossary
 1. Adaptive Learning – Difficulty adjusts based on performance.
