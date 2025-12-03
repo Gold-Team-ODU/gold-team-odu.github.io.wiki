@@ -97,6 +97,9 @@ When in the Battle State, you must solve a set amount of algebra problems in ord
 
 ## Game Over
 You will be returned to the first floor in the game and you must start over.
+- You are returned to the **first floor**.  
+- All progress toward the current run is lost.  
+- You may start a fresh run through a newly generated dungeon.
 
 # Glossary
 **Adaptive Learning** – Difficulty adjusts based on player performance.  
