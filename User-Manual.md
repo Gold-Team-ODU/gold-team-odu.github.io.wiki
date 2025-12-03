@@ -1,4 +1,4 @@
-**Authors:** Brennen Gabriel, Jillian Cequeria, Gabriel Lugo-Maldonado, Bryan Baker
+**Authors:** Brennen Gabriel, Jillian Cequeria, Gabriel Lugo-Maldonado, Bryan Baker, Brandon Thomas
 ***
 
 
